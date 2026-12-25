@@ -2,9 +2,9 @@
 
 Hi, I'm Joshua, a final-year student at the Singapore University of Technology and Design. I study operations research, supply chains and AI, and I like taking a messy decision and turning it into something a person can use.
 
-If you came from my resume, start with this table. Each line on the left has a page here that backs it up.
+Here are four projects from 2026. Each one has its own page that explains what it does, what I did and why.
 
-| On my resume | See the work | What you'll find |
+| Where | See the work | What you'll find |
 |:--|:--|:--|
 | **NCS Group**, Growth and Innovation Intern | [Competitor intelligence dashboard](https://github.com/joshualee123456/ncs-competitor-intelligence) | How ten newsrooms become three stories a week worth reading |
 | **Industry project**, Cargill Ocean Transportation | [Journey Bunny](https://github.com/joshualee123456/cargill-voyage-planner) | How to choose which ship carries which cargo, and when to change your mind |
@@ -69,7 +69,7 @@ The finished product hides most of the thinking, so here is some of it.
 | SQL | NCS |
 | React and TypeScript or JavaScript | Cargill, HTX and the arcade |
 
-My resume also covers work that isn't on GitHub: systems work at Eurokars, my family's online seafood shop, a Kaggle competition where we placed 2nd of 36 teams, flight scheduling research and a dashboard for Skyworks. I'm happy to talk through any of it.
+I've also done systems work at Eurokars, co-founded my family's online seafood shop, placed 2nd of 36 teams in a Kaggle competition, researched flight scheduling and built a dashboard for Skyworks. None of that is on GitHub, but I'm happy to talk through any of it.
 
 ## Say hello
 
