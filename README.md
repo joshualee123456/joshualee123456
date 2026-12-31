@@ -29,7 +29,7 @@ Led a 6-member team to develop JourneyBunny, translating Cargill’s open-ended 
 <br><strong><a href="https://github.com/joshualee123456/face-morph-attack-detection">Face Morph Attack Detection</a></strong><br>
 Final-Year Capstone (HTX)<br>
 Sep 2026 – Present · Frontend Engineer<br><br>
-Co-developed a unified frontend for testing face morph attack detection models, standardising evaluation workflows and performance metrics for fair comparisons. Developed browser-side logic for ensemble weight optimisation and threshold selection based on user-defined error limits without rerunning models.<br><br>
+Co-developed a unified frontend for testing face morph attack detection models, standardising evaluation workflows and performance metrics for fair comparisons. Built tools that reuse saved model scores to optimise ensemble weights and find thresholds from user-defined error limits without rerunning models.<br><br>
 <strong>Tech stack:</strong> React · TypeScript · Figma · Tailwind CSS
 </td>
 <td width="50%" valign="top">
@@ -51,7 +51,7 @@ Co-developed a platform featuring 11 educational mini-games launched by Diabetes
 | **Applied AI & Prompt Engineering** | [NCS – AI summarisation and relevance scoring](https://github.com/joshualee123456/ai-competitor-intelligence-dashboard#how-a-story-gets-its-score) |
 | **Operations Research & Optimisation** | [Cargill – fleet allocation and scenario analysis](https://github.com/joshualee123456/fleet-freight-decision-support#how-it-works) |
 | **Data Engineering & Analytics** | [NCS – automated data collection, validation and dashboarding](https://github.com/joshualee123456/ai-competitor-intelligence-dashboard#how-it-works); [Cargill – voyage calculations and rate estimation](https://github.com/joshualee123456/fleet-freight-decision-support#what-it-does) |
-| **Statistical Analysis & Model Evaluation** | [HTX – browser-side ensemble weight optimisation, cross-validation and threshold analysis](https://github.com/joshualee123456/face-morph-attack-detection#what-i-built) |
+| **Statistical Analysis & Model Evaluation** | [HTX – ensemble weight optimisation, cross-validation and threshold analysis using saved model scores](https://github.com/joshualee123456/face-morph-attack-detection#what-i-built) |
 | **Product Management & Design Thinking** | [Cargill – product scope, decision workflows and team leadership](https://github.com/joshualee123456/fleet-freight-decision-support); [HTX – researcher workflows](https://github.com/joshualee123456/face-morph-attack-detection); [Sugar Smart Arcade – player experience](https://github.com/joshualee123456/sugar-smart-arcade) |
 | **Web Application Development & UI/UX** | [NCS](https://github.com/joshualee123456/ai-competitor-intelligence-dashboard), [Cargill](https://github.com/joshualee123456/fleet-freight-decision-support), [HTX](https://github.com/joshualee123456/face-morph-attack-detection) and [Sugar Smart Arcade](https://github.com/joshualee123456/sugar-smart-arcade) |
 | **Game Design & Development** | [Sugar Smart Arcade – game mechanics, difficulty, scoring and leaderboards](https://github.com/joshualee123456/sugar-smart-arcade#the-games) |
