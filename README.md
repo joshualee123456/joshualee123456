@@ -29,7 +29,7 @@ Led a 6-member team to develop JourneyBunny, translating Cargill’s open-ended 
 <br><strong><a href="https://github.com/joshualee123456/face-morph-attack-detection">Face Morph Attack Detection</a></strong><br>
 Final-Year Capstone (HTX)<br>
 Sep 2026 – Present · Frontend Engineer<br><br>
-Co-developed a unified frontend for testing face morph attack detection models, enabling researchers to compare saved evaluations, optimise ensemble weights and find detection thresholds from user-defined error limits without rerunning models.<br><br>
+Co-developed a unified frontend for testing face morph attack detection models, standardising evaluation workflows and performance metrics to enable fair comparisons, ensemble weight optimisation and threshold selection from user-defined error limits without rerunning models.<br><br>
 <strong>Tech stack:</strong> React · TypeScript · Figma · Tailwind CSS
 </td>
 <td width="50%" valign="top">
