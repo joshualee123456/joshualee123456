@@ -37,7 +37,7 @@ Co-developed a unified frontend for testing face morph attack detection models, 
 <br><strong><a href="https://github.com/joshualee123456/sugar-smart-arcade">Sugar Smart Arcade</a></strong><br>
 Volunteer Project (Diabetes Singapore)<br>
 Oct 2026 – Nov 2026 · Game Developer<br><br>
-Co-developed a platform featuring 11 educational mini-games launched by Diabetes Singapore at its World Diabetes Day Festival 2026. Adapted popular game mechanics with a Singaporean twist, varying difficulty to engage all ages and encouraging competition through leaderboards.<br><br>
+Co-developed a platform featuring 11 educational mini-games launched by Diabetes Singapore at its World Diabetes Day Festival 2026, which attracted 15,000+ attendees. Adapted popular game mechanics with a Singaporean twist, varying difficulty to engage all ages and encouraging competition through leaderboards.<br><br>
 <a href="https://ds-games-theta.vercel.app/">Play Sugar Smart Arcade</a><br><br>
 <strong>Tech stack:</strong> React · JavaScript · CSS · SVG · Web Audio API
 </td>
