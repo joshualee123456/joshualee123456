@@ -1,78 +1,57 @@
-<img src="images/hero.png" alt="Joshua Lee. I build data and AI tools that help people make better decisions. Engineering Systems and Design, SUTD, Singapore, graduating May 2027." width="100%">
+Hi, I'm Joshua, a final-year Engineering Systems and Design student at the Singapore University of Technology and Design (SUTD). I specialise in **Business Analytics and Operations Research** and **Supply Chain and Logistics**, with a minor in **Artificial Intelligence**. My interests lie in applied AI, mathematical optimisation and supply chain analytics.
 
-Hi, I'm Joshua, a final-year student at the Singapore University of Technology and Design. I study operations research, supply chains and AI, and I like taking a messy decision and turning it into something a person can use.
+Below are four selected projects from 2026. Each case study outlines the problem, my contributions, technical approach and results.
 
-Here are four projects from 2026. Each one has its own page that explains what it does, what I did and why.
-
-| Where | See the work | What you'll find |
-|:--|:--|:--|
-| **NCS Group**, Growth and Innovation Intern | [Competitor intelligence dashboard](https://github.com/joshualee123456/ncs-competitor-intelligence) | How ten newsrooms become three stories a week worth reading |
-| **Industry project**, Cargill Ocean Transportation | [Journey Bunny](https://github.com/joshualee123456/cargill-voyage-planner) | How to choose which ship carries which cargo, and when to change your mind |
-| **Final-year capstone**, HTX | [Face morph testing platform](https://github.com/joshualee123456/htx-face-morph-testing) | How researchers can compare AI models fairly |
-| **Health games**, Diabetes Singapore | [Sugar Smart Arcade](https://github.com/joshualee123456/diabetes-sugar-smart-arcade) | Eleven health games you can [play right now](https://ds-games-theta.vercel.app/) |
-
-## The four projects
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/joshualee123456/ncs-competitor-intelligence"><img src="images/ncs.png" alt="Competitor intelligence dashboard"></a>
-<br><b>Competitor intelligence dashboard</b><br>
-NCS Group, Jun to Sep 2026. Built on my own.<br><br>
-Collects news from ten company newsrooms, has AI score each story against six questions, and shows the three that matter most each week.<br><br>
-<sub>Python, Streamlit, SQLite, prompt design</sub>
+<a href="https://github.com/joshualee123456/ncs-competitor-intelligence"><img src="images/ncs.png" alt="AI-Powered Competitor Intelligence Dashboard" width="100%"></a>
+<br><strong><a href="https://github.com/joshualee123456/ncs-competitor-intelligence">AI-Powered Competitor Intelligence Dashboard</a></strong><br>
+Internship Project (NCS Group)<br>
+Jun 2026 – Sep 2026 · Strategy and Innovation Intern, CEO Office<br><br>
+Designed and deployed an AI-powered dashboard that automates competitor news collection, assesses the relevance of each development to NCS with explainable AI scoring and surfaces the top three insights each week. Built as a reusable framework for other teams.<br><br>
+<strong>Tech stack:</strong> Python · Streamlit · SQLite · BeautifulSoup · Custom GPT
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/joshualee123456/cargill-voyage-planner"><img src="images/cargill.png" alt="Journey Bunny"></a>
-<br><b>Journey Bunny</b><br>
-Cargill, Sep to Dec 2026. Team of six.<br><br>
-Finds the most profitable plan for 15 ships and 11 cargoes, explains every choice in dollars, and says how far fuel can rise before the plan should change.<br><br>
-<sub>Python, SciPy, FastAPI, React, TypeScript</sub>
+<a href="https://github.com/joshualee123456/cargill-voyage-planner"><img src="images/cargill.png" alt="JourneyBunny – Fleet &amp; Freight Decision Support Tool" width="100%"></a>
+<br><strong><a href="https://github.com/joshualee123456/cargill-voyage-planner">Fleet &amp; Freight Decision Support Tool</a></strong><br>
+Supply Chain Industrial Project (Cargill Ocean Transportation)<br>
+Sep 2026 – Dec 2026 · Team Lead<br><br>
+Led a 6-member team to develop JourneyBunny, translating Cargill’s open-ended brief into four connected tools to maximise fleet returns, justify vessel choices through cost breakdowns, derive market-backed rates to guide cargo selection and pinpoint when fuel prices or delays warrant re-planning.<br><br>
+<strong>Tech stack:</strong> Python · SciPy (HiGHS) · FastAPI · React · TypeScript
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/joshualee123456/htx-face-morph-testing"><img src="images/htx.png" alt="Face morph testing platform"></a>
-<br><b>Face morph testing platform</b><br>
-HTX capstone, Sep 2026 to May 2027. Team of six.<br><br>
-Lets researchers test, combine and compare models that spot blended passport photos. I build the screens for combining and comparing.<br><br>
-<sub>React, TypeScript, model evaluation</sub>
+<a href="https://github.com/joshualee123456/htx-face-morph-testing"><img src="images/htx.png" alt="Face Morph Attack Detection – Model Evaluation Platform" width="100%"></a>
+<br><strong><a href="https://github.com/joshualee123456/htx-face-morph-testing">Face Morph Attack Detection</a></strong><br>
+Final-Year Capstone (HTX)<br>
+Sep 2026 – Present · Frontend Engineer<br><br>
+Co-developed a unified frontend for testing face morph attack detection models, enabling researchers to compare saved evaluations, optimise ensemble weights and find detection thresholds from user-defined error limits without rerunning models.<br><br>
+<strong>Tech stack:</strong> React · TypeScript · Figma · Tailwind CSS
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/joshualee123456/diabetes-sugar-smart-arcade"><img src="images/arcade.png" alt="Sugar Smart Arcade"></a>
-<br><b>Sugar Smart Arcade</b><br>
-Diabetes Singapore, Oct to Nov 2026. Team of two.<br><br>
-Eleven short touchscreen games about food, the body and diabetes, with local food, local places and a source for the facts.<br><br>
-<sub>React, JavaScript, game design, puzzle generation</sub>
+<a href="https://github.com/joshualee123456/diabetes-sugar-smart-arcade"><img src="images/arcade.png" alt="Sugar Smart Arcade" width="100%"></a>
+<br><strong><a href="https://github.com/joshualee123456/diabetes-sugar-smart-arcade">Sugar Smart Arcade</a></strong><br>
+Volunteer Project (Diabetes Singapore)<br>
+Oct 2026 – Nov 2026 · Game Developer<br><br>
+Co-developed a platform featuring 11 educational mini-games launched by Diabetes Singapore at its World Diabetes Day Festival 2026. Adapted popular game mechanics with a Singaporean twist, varying difficulty to engage all ages and encouraging competition through leaderboards.<br><br>
+<a href="https://ds-games-theta.vercel.app/">Play Sugar Smart Arcade</a><br><br>
+<strong>Tech stack:</strong> React · JavaScript · CSS · Web Audio API
 </td>
 </tr>
 </table>
 
-## Four times I changed my mind
+## Skills &amp; Applications
 
-The finished product hides most of the thinking, so here is some of it.
-
-- **I threw out our first way of setting prices.** For Cargill, we first worked out market prices from our own costs. That was circular: we were checking our plan against ourselves. We switched to market reference prices first, with our costs as the check. [Read more](https://github.com/joshualee123456/cargill-voyage-planner#decisions-that-shaped-it)
-- **I stopped trusting one test split.** For HTX, my tool suggested model settings from a small slice of the images. The slice was too small to trust, so now every image gets a turn at being the test. [Read more](https://github.com/joshualee123456/htx-face-morph-testing#decisions-that-shaped-it)
-- **I replaced keywords with questions.** At NCS, sorting news by keyword could tell you what a story mentioned, but not whether it mattered. Six scored questions can. [Read more](https://github.com/joshualee123456/ncs-competitor-intelligence#decisions-that-shaped-it)
-- **I took the maths out of a game.** After playtesting, sums from food labels made way for general knowledge questions. [Read more](https://github.com/joshualee123456/diabetes-sugar-smart-arcade#decisions-that-shaped-it)
-
-## What I use, and where
-
-| Skill | Where you can see it |
+| Skill | Applied in |
 |:--|:--|
-| Optimisation and operations research | [The fleet planner in Journey Bunny](https://github.com/joshualee123456/cargill-voyage-planner#how-it-works) |
-| Designing AI that people can check | [The scoring system at NCS](https://github.com/joshualee123456/ncs-competitor-intelligence#how-a-story-gets-its-score) |
-| Statistics and model evaluation | [The threshold finder for HTX](https://github.com/joshualee123456/htx-face-morph-testing#what-i-built) |
-| Product and game design | [The arcade](https://github.com/joshualee123456/diabetes-sugar-smart-arcade#the-games) |
-| Python | NCS and Cargill |
-| SQL | NCS |
-| React and TypeScript or JavaScript | Cargill, HTX and the arcade |
-
-I've also done systems work at Eurokars, co-founded my family's online seafood shop, placed 2nd of 36 teams in a Kaggle competition, researched flight scheduling and built a dashboard for Skyworks. None of that is on GitHub, but I'm happy to talk through any of it.
-
-## Say hello
-
-[LinkedIn](https://www.linkedin.com/in/joshyboshy/) or joshua_leesayhwee@mymail.sutd.edu.sg
-
-<sub>Most of this work belongs to clients or was built with a team, so the code stays private. The pages explain it instead, and each one says exactly what I did.</sub>
+| **Applied AI & Prompt Engineering** | [NCS – AI summarisation and relevance scoring](https://github.com/joshualee123456/ncs-competitor-intelligence#how-a-story-gets-its-score) |
+| **Operations Research & Optimisation** | [Cargill – fleet allocation and scenario analysis](https://github.com/joshualee123456/cargill-voyage-planner#how-it-works) |
+| **Data Engineering & Analytics** | [NCS – automated data collection, validation and dashboarding](https://github.com/joshualee123456/ncs-competitor-intelligence#how-it-works); [Cargill – voyage calculations and rate estimation](https://github.com/joshualee123456/cargill-voyage-planner#what-it-does) |
+| **Statistical Analysis & Model Evaluation** | [HTX – ensemble weight optimisation, cross-validation and threshold analysis](https://github.com/joshualee123456/htx-face-morph-testing#what-i-built) |
+| **Product Management & Design Thinking** | [Cargill – product scope, decision workflows and team leadership](https://github.com/joshualee123456/cargill-voyage-planner); [HTX – researcher workflows](https://github.com/joshualee123456/htx-face-morph-testing); [Sugar Smart Arcade – player experience](https://github.com/joshualee123456/diabetes-sugar-smart-arcade) |
+| **Web Application Development & UI/UX** | [NCS](https://github.com/joshualee123456/ncs-competitor-intelligence), [Cargill](https://github.com/joshualee123456/cargill-voyage-planner), [HTX](https://github.com/joshualee123456/htx-face-morph-testing) and [Sugar Smart Arcade](https://github.com/joshualee123456/diabetes-sugar-smart-arcade) |
+| **Game Design & Development** | [Sugar Smart Arcade – game mechanics, difficulty, scoring and leaderboards](https://github.com/joshualee123456/diabetes-sugar-smart-arcade#the-games) |
